@@ -335,7 +335,7 @@ Compatible
  a| 
 Compatible
  a| 
-Oui
+Non
  a| 
 Non
  a| 
@@ -1186,9 +1186,9 @@ Oui (9.7)
  a| 
 Oui (9.6 et 9.4)
  a| 
-Oui (9.5)
+Non
  a| 
-Oui (9.5)
+Non
  a| 
 Oui (9.4)
  a| 

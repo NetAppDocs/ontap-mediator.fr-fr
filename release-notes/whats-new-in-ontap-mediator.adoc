@@ -115,10 +115,10 @@ NOTE: Pour plus d'informations sur les versions du système d'exploitation et de
 * Prise en charge de RHEL :
 +
 ** Compatible : 8.9, 8.7, 8.6, 8.5 et 8.4.
-** Recommandé : 9.5, 9.4, 9.2, 9.0, 8.10 et 8.8.
+** Recommandé: 9.4, 9.2, 9.0, 8.10 et 8.8.
 
 
-* Prise en charge de Rocky Linux 9.5 et 8.10.
+* Prise en charge de Rocky Linux 8.10.
 * Ajoute de nouveaux certificats pour la vérification de signature de code.
 * Ajout de la prise en charge du saut des vérifications de signature de code à l’aide de l’indicateur  `-skip-code-signature-check`.
 * Le programme d'installation affiche des avertissements lorsqu'il détecte des certificats de signature de code expirés.
@@ -135,7 +135,7 @@ NOTE: Pour plus d'informations sur les versions du système d'exploitation et de
 ** Recommandé: 9.4, 9.2, 9.0, 8.10 et 8.8.
 
 
-* Prise en charge de Rocky Linux 9.5 et 8.10.
+* Prise en charge de Rocky Linux 8.10.
 * Prise en charge FIPS pour RHEL et Rocky Linux.
 * Ajout d’améliorations des performances pour une plus grande évolutivité.
 * Amélioration des noms de fichiers afin de simplifier la configuration des certificats signés par une infrastructure à clés publiques (PKI).
